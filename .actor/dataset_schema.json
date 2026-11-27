@@ -1,0 +1,59 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "record_type": { "type": "string", "title": "Record Type" },
+      "domain": { "type": "string", "title": "Storefront Domain" },
+      "url": { "type": "string", "title": "Audited URL" },
+      "page_type": { "type": "string", "title": "Page Category" },
+      "http_status": { "type": "integer", "title": "HTTP Status" },
+      "score_0_to_100": { "type": "integer", "title": "EAA Readiness Score (0-100)" },
+      "eaa_readiness_verdict": { "type": "string", "title": "EAA Readiness Verdict" },
+      "platform_detected": { "type": "string", "title": "Platform Detected" },
+      "overlay_widget_detected": { "type": "string", "title": "Overlay Widget Detected" },
+      "has_accessibility_statement_link": { "type": "boolean", "title": "Has Accessibility Statement Link" },
+      "pages_audited": { "type": "integer", "title": "Pages Audited" },
+      "critical_violations_count": { "type": "integer", "title": "Critical Violations" },
+      "warnings_count": { "type": "integer", "title": "Warnings" },
+      "violations": { "type": "array", "title": "Detailed Violations & Fixes", "items": { "type": "object" } },
+      "audited_at_utc": { "type": "string", "title": "Audited At (UTC)" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "EAA & WCAG 2.2 Readiness Overview",
+      "transformation": {
+        "fields": [
+          "record_type",
+          "domain",
+          "url",
+          "page_type",
+          "score_0_to_100",
+          "eaa_readiness_verdict",
+          "platform_detected",
+          "overlay_widget_detected",
+          "has_accessibility_statement_link",
+          "critical_violations_count",
+          "warnings_count"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "record_type": { "label": "Type", "format": "text" },
+          "domain": { "label": "Domain", "format": "text" },
+          "url": { "label": "URL", "format": "link" },
+          "page_type": { "label": "Page Type", "format": "text" },
+          "score_0_to_100": { "label": "Score (0-100)", "format": "number" },
+          "eaa_readiness_verdict": { "label": "EAA Verdict", "format": "text" },
+          "platform_detected": { "label": "Platform", "format": "text" },
+          "overlay_widget_detected": { "label": "Overlay Widget", "format": "text" },
+          "has_accessibility_statement_link": { "label": "Statement Link", "format": "boolean" },
+          "critical_violations_count": { "label": "Critical", "format": "number" },
+          "warnings_count": { "label": "Warnings", "format": "number" }
+        }
+      }
+    }
+  }
+}

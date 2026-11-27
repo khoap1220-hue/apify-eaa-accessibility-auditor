@@ -1,0 +1,48 @@
+{
+  "title": "EAA & WCAG 2.2 E-Commerce Accessibility Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Storefront or Page URLs",
+      "type": "array",
+      "description": "List of e-commerce storefront, product, cart, or checkout URLs to audit for European Accessibility Act (EAA / EN 301 549 / WCAG 2.2 Level AA) readiness.",
+      "editor": "requestListSources",
+      "default": [
+        {
+          "url": "https://khoaphan.dev"
+        }
+      ],
+      "prefill": [
+        {
+          "url": "https://khoaphan.dev"
+        }
+      ]
+    },
+    "maxPagesPerSite": {
+      "title": "Max Pages Per Storefront",
+      "type": "integer",
+      "description": "Maximum number of internal pages to crawl per storefront (auto-discovers priority /products, /collections, /cart, /checkout, /contact, and /accessibility routes on the same host).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "respectRobotsTxt": {
+      "title": "Respect robots.txt",
+      "type": "boolean",
+      "description": "Check /robots.txt before crawling each storefront and skip disallowed paths.",
+      "default": true
+    },
+    "timeoutSecs": {
+      "title": "HTTP Timeout (seconds)",
+      "type": "integer",
+      "description": "Per-page HTTP request timeout in seconds.",
+      "default": 15,
+      "minimum": 3,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

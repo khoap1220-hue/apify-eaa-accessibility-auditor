@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EAA & WCAG 2.2 E-Commerce Accessibility Audit Output",
+  "description": "Structured per-page and site-summary EAA / WCAG 2.2 Level AA audit records plus a downloadable plain-English Markdown remediation report.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "EAA & Checkout Readiness Audit Records",
+      "description": "Dataset containing per-page and site-summary EAA / WCAG 2.2 AA audit items with selectors and plain-English fixes",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "markdownReport": {
+      "type": "string",
+      "title": "Plain-English EAA Audit Report (Markdown)",
+      "description": "Ready-to-share EAA_AUDIT_REPORT.md stored in the default Key-Value Store",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/EAA_AUDIT_REPORT.md"
+    }
+  }
+}

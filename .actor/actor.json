@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "eaa-accessibility-auditor",
+  "title": "EAA & WCAG 2.2 E-Commerce Accessibility Auditor",
+  "description": "Deterministic European Accessibility Act (EAA / EN 301 549 / WCAG 2.2 AA) & checkout readiness auditor for Shopify, WooCommerce, Magento, and custom storefronts. Flags blockers, overlay widget risks, and generates plain-English fix reports.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
