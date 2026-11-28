@@ -10,7 +10,7 @@ Since **June 28, 2025** (actively enforced across EU member states in 2025–202
 
 | Audit Pillar | Standard Mapping | Deterministic Checks Performed |
 | :--- | :--- | :--- |
-| **1. Document, Language & Zoom** | `WCAG 3.1.1`, `2.4.2`, `1.4.4` | Missing `<html lang="...">`, empty `<title>`, and mobile viewport zoom locks (`user-scalable=no` or `maximum-scale < 2.0`). |
+| **1. Document, Language & Viewport Scaling** | `WCAG 3.1.1`, `2.4.2`, `1.4.4` | Missing `<html lang="...">`, empty `<title>`, and mobile viewport scaling locks (`user-scalable=no` or `maximum-scale < 2.0`). |
 | **2. Product & Storefront Media** | `WCAG 1.1.1` | `<img>` tags missing `alt` attributes entirely while distinguishing valid decorative `alt=""` images from product gallery images. |
 | **3. Forms, Search & Checkout** | `WCAG 1.3.1`, `1.3.5`, `3.3.2`, `4.1.2` | Unlabeled `<input>`, `<select>`, and `<textarea>` fields (including placeholder-only traps) plus missing `autocomplete` tokens on customer email/name/phone/address fields. |
 | **4. Buttons, Cart Icons & Links** | `WCAG 2.4.4`, `4.1.2` | Icon-only cart/search/menu `<button>` and `<a href>` elements with zero accessible text, `aria-label`, or SVG/image labels, plus ambiguous `"Click here"` links. |
@@ -78,3 +78,9 @@ In addition to structured JSON dataset items (`site_summary` and `page_audit`) r
 
 **Author:** Khoa Phan — [https://khoaphan.dev](https://khoaphan.dev)  
 **Contact:** `khoa@khoaphan.dev` (custom EAA storefront remediation, Playwright authenticated checkout testing, GitHub Actions CI accessibility gates, and MCP / agency white-label integrations).
+
+---
+
+## Self-Hosted Docker / Gumroad Kit
+- **Self-Hosted API (`$19` — Instant Download):** [KIT-03 — EAA / WCAG 2.2 Auditor API (Docker + FastAPI)](https://khoapster1.gumroad.com/l/eaa-wcag-auditor-api) for unlimited private storefront & CI/CD scans.
+- **Live Apify Task Example:** [Audit Shopify EU Storefront (EAA / WCAG 2.2)](https://apify.com/khoaphan/eaa-accessibility-auditor/examples/audit-shopify-eu-storefront-eaa-wcag22) · **48h Storefront Remediation (`$65–$145`, 100% Async):** [khoaphan.dev/services](https://khoaphan.dev/services/?ref=gh-apify-eaa-readme)
